@@ -1,0 +1,15 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "foni-voices",
+  "displayName": "Foní Voices",
+  "description": "Browse licensed native voice data from Foní Voices: languages, regional accents, public demos, published prices, and free 2-minute sample requests.",
+  "version": "1.1.8",
+  "logo": "assets/logo.svg",
+  "author": { "name": "Salonica LLC", "url": "https://fonivoices.com" },
+  "keywords": ["voice", "tts", "speech", "audio", "accents", "languages", "dataset"],
+  "suggestedPrompts": [
+    "Which regional Spanish accents does Foní Voices have?",
+    "Play a British English demo from Foní Voices",
+    "What does a 15-minute licensed recording cost at Foní Voices?"
+  ]
+}
