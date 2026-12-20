@@ -4,7 +4,7 @@ Foní Voices (fonivoices.com) supplies licensed human voice data so teams can tr
 
 ## Tools
 
-- `list_languages`, `list_accents`: browse 25 languages and 29 regional accents.
+- `list_languages`, `list_accents`: browse 29 languages and 53 regional accents; 125 public demo recordings are available through `get_sample`.
 - `get_sample`: play a public demo recording.
 - `get_quote`: published unit prices.
 - `request_free_samples`, `request_slack_channel`: request free 2-minute samples or a shared Slack Connect channel (work email required).
@@ -14,3 +14,14 @@ Foní Voices (fonivoices.com) supplies licensed human voice data so teams can tr
 Request and checkout tools ask the assistant to show the contact details and get explicit approval first.
 
 Docs: https://fonivoices.com/mcp · Privacy: https://fonivoices.com/privacy · Terms: https://fonivoices.com/terms · Support: hello@fonivoices.com
+
+
+
+
+
+
+
+
+
+
+
